@@ -1,0 +1,7 @@
+requests>=2.31
+jdatetime>=5.0
+tzdata
+Pillow>=10.0
+arabic-reshaper>=3.0
+python-bidi>=0.4.2
+psycopg[binary]>=3.1
